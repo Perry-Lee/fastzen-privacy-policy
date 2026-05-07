@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy · FastZen</title>
+<meta name="description" content="FastZen Privacy Policy — what we collect, how we use it, and your choices." />
+<style>
+  :root {
+    --bg: #F5F0E8;
+    --text: #2A2119;
+    --text-secondary: #7D7167;
+    --text-dim: #B3A898;
+    --accent: #BF6841;
+    --green: #4D7F5E;
+    --card: #FFFFFF;
+    --border: #E8DFD2;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "DM Sans", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .brand {
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 1.15;
+    margin: 0 0 8px;
+    color: var(--text);
+  }
+  .updated {
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 36px;
+  }
+  h2 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    font-size: 26px;
+    margin: 32px 0 12px;
+    color: var(--text);
+  }
+  h2:first-child { margin-top: 0; }
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 20px 0 8px;
+    color: var(--text);
+  }
+  p, ul { margin: 0 0 14px; color: var(--text); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(191,104,65,0.3); }
+  a:hover { border-bottom-color: var(--accent); }
+  strong { font-weight: 600; }
+  .callout {
+    background: var(--bg);
+    border-left: 3px solid var(--green);
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 16px 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+  }
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    color: var(--text-dim);
+    font-size: 13px;
+  }
+  @media (max-width: 540px) {
+    .wrap { padding: 32px 16px 64px; }
+    main { padding: 24px 20px; }
+    h1 { font-size: 34px; }
+    h2 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">FastZen</div>
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: May 7, 2026</div>
+    </header>
+
+    <main>
+      <div class="callout">
+        <strong>The short version:</strong> FastZen stores your fasting, weight, and hydration data on your device. We don't run our own servers, we don't have analytics, and we don't sell your data. Apple handles purchases.
+      </div>
+
+      <h2>1. Who we are</h2>
+      <p>FastZen ("the app", "we") is an intermittent fasting tracker for iOS and Apple Watch. This policy explains what data the app handles and how Apple's services are involved.</p>
+
+      <h2>2. Data stored on your device</h2>
+      <p>FastZen stores the following data locally on your device using Apple's SwiftData and UserDefaults:</p>
+      <ul>
+        <li><strong>Fasting sessions</strong> — start time, end time, plan type, and notes you add.</li>
+        <li><strong>Weight entries</strong> — values and dates you log.</li>
+        <li><strong>Hydration entries</strong> — water intake amounts and timestamps.</li>
+        <li><strong>App settings</strong> — preferences such as units, target plan, and notification choices.</li>
+      </ul>
+      <p>This data stays on your device. We do not run a backend server, and we do not receive a copy of it.</p>
+
+      <h2>3. Data shared between FastZen components</h2>
+      <p>FastZen uses an Apple <strong>App Group</strong> (<code>group.com.perrylee.fastzen</code>) so the main app, the Apple Watch app, and the Home Screen / Watch widgets can read the same fasting data. This sharing happens entirely on your device or between your paired devices through Apple's frameworks.</p>
+
+      <h2>4. Apple HealthKit</h2>
+      <p>If you grant permission, FastZen can read and write the following HealthKit data types so your fasting tracker stays in sync with the Health app:</p>
+      <ul>
+        <li>Body Mass (weight)</li>
+        <li>Height</li>
+        <li>Dietary Water (hydration)</li>
+      </ul>
+      <p>HealthKit access is optional. You can grant or revoke permissions at any time in <em>Settings → Privacy & Security → Health → FastZen</em>. We never see your HealthKit data — it is managed by iOS and stays on your device or in your iCloud, governed by Apple's privacy controls.</p>
+
+      <h2>5. Notifications</h2>
+      <p>If you enable notifications, FastZen schedules local reminders (e.g., "fast complete", "milestone reached") on your device using Apple's UserNotifications framework. These are local notifications — they are not sent through any server we operate.</p>
+
+      <h2>6. Purchases (StoreKit)</h2>
+      <p>In-app subscriptions and purchases are processed by <strong>Apple via StoreKit</strong>. FastZen verifies your subscription status using Apple's signed transaction records. We do not see your payment details, billing address, or Apple ID. For information about how Apple handles your purchase data, see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+      <p>You can manage or cancel subscriptions any time in <em>Settings → [Your Name] → Subscriptions</em> on your iPhone.</p>
+
+      <h2>7. Analytics and tracking</h2>
+      <p>FastZen does <strong>not</strong> include third-party analytics, advertising SDKs, crash reporting services, or tracking pixels. We do not assign you an advertising identifier and we do not track your activity across other apps or websites.</p>
+
+      <h2>8. Data we do not collect</h2>
+      <ul>
+        <li>We do not require an account, email address, or phone number.</li>
+        <li>We do not collect your contacts, photos (unless you choose to share a card), location, or microphone audio.</li>
+        <li>We do not sell or share data with data brokers.</li>
+      </ul>
+
+      <h2>9. Your choices and control</h2>
+      <ul>
+        <li><strong>Delete your data:</strong> Uninstalling FastZen removes the app's local data from your device. Individual fasting, weight, and hydration entries can also be deleted from inside the app.</li>
+        <li><strong>HealthKit:</strong> Revoke read/write permissions in iOS Settings at any time.</li>
+        <li><strong>Notifications:</strong> Disable in iOS Settings or inside FastZen.</li>
+        <li><strong>Subscriptions:</strong> Manage through Apple's Subscriptions settings.</li>
+      </ul>
+
+      <h2>10. Children's privacy</h2>
+      <p>FastZen is not directed to children under 13 (or the age of digital consent in your jurisdiction). We do not knowingly collect data from children.</p>
+
+      <h2>11. Changes to this policy</h2>
+      <p>If we make material changes, we'll update the "Last updated" date at the top of this page and, where appropriate, notify you in the app. Continued use of FastZen after a change means you accept the revised policy.</p>
+
+      <h2>12. Contact</h2>
+      <p>Questions about this policy? Email <a href="mailto:lpgreat@qq.com">lpgreat@qq.com</a>.</p>
+    </main>
+
+    <footer>
+      © 2026 FastZen
+    </footer>
+  </div>
+</body>
+</html>
